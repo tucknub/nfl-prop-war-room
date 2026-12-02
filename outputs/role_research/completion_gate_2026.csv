@@ -164,7 +164,7 @@ season,week,game_id,home_team,away_team,schedule_final,pbp_present,fourth_quarte
 2026,11,2026_11_TEN_DAL,DAL,TEN,True,True,True,63,63,True
 2026,12,2026_12_ATL_MIN,MIN,ATL,True,True,True,57,62,True
 2026,12,2026_12_BAL_HOU,HOU,BAL,True,True,True,76,61,True
-2026,12,2026_12_CAR_TB,TB,CAR,True,False,False,0,0,False
+2026,12,2026_12_CAR_TB,TB,CAR,True,True,True,69,58,True
 2026,12,2026_12_CHI_DET,DET,CHI,True,True,True,68,72,True
 2026,12,2026_12_DEN_PIT,PIT,DEN,True,True,True,47,69,True
 2026,12,2026_12_GB_LA,LA,GB,True,True,True,70,44,True
