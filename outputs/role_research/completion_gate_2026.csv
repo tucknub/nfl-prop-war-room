@@ -186,7 +186,7 @@ season,week,game_id,home_team,away_team,schedule_final,pbp_present,fourth_quarte
 2026,13,2026_13_GB_NO,NO,GB,False,False,False,0,0,False
 2026,13,2026_13_HOU_PIT,PIT,HOU,False,False,False,0,0,False
 2026,13,2026_13_JAX_CHI,CHI,JAX,False,False,False,0,0,False
-2026,13,2026_13_KC_LA,LA,KC,False,False,False,0,0,False
+2026,13,2026_13_KC_LA,LA,KC,True,True,True,52,69,True
 2026,13,2026_13_LAC_TB,TB,LAC,False,False,False,0,0,False
 2026,13,2026_13_MIA_DEN,DEN,MIA,False,False,False,0,0,False
 2026,13,2026_13_PHI_ARI,ARI,PHI,False,False,False,0,0,False
