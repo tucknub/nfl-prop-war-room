@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": 2026,
   "status": "PUBLISHED",
-  "generated_at_utc": "2026-12-04T22:05:40Z",
+  "generated_at_utc": "2026-12-05T21:58:21Z",
   "published_through_week": 12,
   "completed_games": 179,
   "message": "Published through Week 12 after all completed-week gates passed.",
@@ -14,8 +14,8 @@
       "latest_week": 13,
       "cache_hit": false,
       "cache_path": "pbp_2026.csv.gz",
-      "cache_mtime_utc": "2026-12-04T22:05:42Z",
-      "fetched_at_utc": "2026-12-04T22:05:41Z",
+      "cache_mtime_utc": "2026-12-05T21:58:23Z",
+      "fetched_at_utc": "2026-12-05T21:58:22Z",
       "nflreadpy_version": "0.1.5",
       "error": ""
     },
@@ -26,20 +26,20 @@
       "latest_week": 13,
       "cache_hit": false,
       "cache_path": "player_stats_2026.csv.gz",
-      "cache_mtime_utc": "2026-12-04T22:05:42Z",
-      "fetched_at_utc": "2026-12-04T22:05:42Z",
+      "cache_mtime_utc": "2026-12-05T21:58:24Z",
+      "fetched_at_utc": "2026-12-05T21:58:23Z",
       "nflreadpy_version": "0.1.5",
       "error": ""
     },
     {
       "source": "rosters_weekly",
-      "rows": 31556,
+      "rows": 31559,
       "weeks": "1,2,3,4,5,6,7,8,9,10,11,12,13",
       "latest_week": 13,
       "cache_hit": false,
       "cache_path": "rosters_weekly_2026.csv.gz",
-      "cache_mtime_utc": "2026-12-04T22:05:42Z",
-      "fetched_at_utc": "2026-12-04T22:05:42Z",
+      "cache_mtime_utc": "2026-12-05T21:58:24Z",
+      "fetched_at_utc": "2026-12-05T21:58:24Z",
       "nflreadpy_version": "0.1.5",
       "error": ""
     },
@@ -50,8 +50,8 @@
       "latest_week": 18,
       "cache_hit": false,
       "cache_path": "schedules_2026.csv.gz",
-      "cache_mtime_utc": "2026-12-04T22:05:43Z",
-      "fetched_at_utc": "2026-12-04T22:05:42Z",
+      "cache_mtime_utc": "2026-12-05T21:58:24Z",
+      "fetched_at_utc": "2026-12-05T21:58:24Z",
       "nflreadpy_version": "0.1.5",
       "error": ""
     },
@@ -62,8 +62,8 @@
       "latest_week": 13,
       "cache_hit": false,
       "cache_path": "snap_counts_2026.csv.gz",
-      "cache_mtime_utc": "2026-12-04T22:05:43Z",
-      "fetched_at_utc": "2026-12-04T22:05:43Z",
+      "cache_mtime_utc": "2026-12-05T21:58:24Z",
+      "fetched_at_utc": "2026-12-05T21:58:24Z",
       "nflreadpy_version": "0.1.5",
       "error": ""
     }
@@ -99,7 +99,7 @@
     17,
     18
   ],
-  "staging_run_id": "2026-12-b31aa20c00",
+  "staging_run_id": "2026-12-f71d053a2d",
   "staging_files": [
     "canonical_role_2026_live.csv.gz",
     "game_player_usage_2026_live.csv.gz",
