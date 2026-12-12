@@ -197,12 +197,12 @@
     "2026_13_SF_NYG",
     "2026_13_WAS_TEN"
   ],
-  "generated_at_utc": "2026-12-11T07:13:05Z",
-  "canonical_rows": 5313,
+  "generated_at_utc": "2026-12-12T07:09:13Z",
+  "canonical_rows": 5317,
   "situational_rows": 41448,
   "production_rows": 3682,
   "opportunity_event_rows": 22073,
-  "quality_pass_rows": 5313,
+  "quality_pass_rows": 5317,
   "confirmed_partial_rows": 0,
   "suspected_partial_rows": 0,
   "limitations": [
@@ -213,12 +213,12 @@
     "Only consecutive fully completed regular-season weeks are admitted."
   ],
   "output_hashes": {
-    "canonical_sha256": "46ccb9abf47395421d13bf72f9927828f5f8429778684266839fd5f4025030d7",
+    "canonical_sha256": "fc64eb4b0a20706a4c07821dfb522d51f2d738385f1ae00222acfe51052e829e",
     "situational_sha256": "8c6c1776609cc6129774d2390000f0917b456549aa2c5e2e7fb276dc90d971a1",
     "production_sha256": "43f13a00ef2df453fc83f0e94baf99fba4ef1c7f9f853d61fa6aeddf6ceee1de",
     "events_sha256": "2cf6606149a2e6c6a140299f4841bdf8e2a0c5d6fa740b354c2dc0cc9dad702c",
-    "partial_sha256": "25ca645db61d82e49b7d9f742bc8144a0b6a024caecd6377ffcc6a89bb73e046",
-    "join_sha256": "24ce593e7e2a4ca4e81418778a1a90aa423636f2ba05119b100a68aadbbc886e",
-    "source_sha256": "d8fadfe684d22ad4e419a6499c11a562dcc2b468aca59c6193942287577e054a"
+    "partial_sha256": "3d2e50f1ada3952d089b6160246660e68e24a7c986bcd9714c266795f6516946",
+    "join_sha256": "f6138762dc54a4bca040e37ed5a16bfe7658d5ae7999a0bf081430eebcd8fd85",
+    "source_sha256": "70e432bb211892e53f7451cd90d45b0390b43f14e97228927c3bfdf50f76162b"
   }
 }

@@ -6,7 +6,7 @@
     {
       "check": "canonical_not_empty",
       "passed": true,
-      "observed": 5313,
+      "observed": 5317,
       "expected": "> 0"
     },
     {
@@ -93,19 +93,19 @@
     {
       "check": "all_offense_snap_identity_coverage",
       "passed": true,
-      "observed": 0.9798545047565753,
+      "observed": 1.0,
       "expected": ">= 0.95 diagnostic floor"
     },
     {
       "check": "report_snap_identity_coverage",
       "passed": true,
-      "observed": 0.9995255041518387,
+      "observed": 1.0,
       "expected": ">= 0.99"
     },
     {
       "check": "opportunity_to_snap_coverage",
       "passed": true,
-      "observed": 0.9991852254209669,
+      "observed": 0.9997284084736556,
       "expected": ">= 0.995"
     }
   ]

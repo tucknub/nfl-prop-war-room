@@ -1,2 +1,2 @@
 season,through_week,completed_games,canonical_rows,opportunity_events,snap_game_teams,expected_game_teams,unresolved_event_rows,unresolved_snap_rows,report_snap_rows,unresolved_report_snap_rows,opportunity_identity_coverage,snap_identity_coverage,report_snap_identity_coverage,opportunity_to_snap_coverage,partial_game_evidence_mode
-2026,13,193,5313,22073,386,386,0,144,4215,2,1.0,0.9798545047565753,0.9995255041518387,0.9991852254209669,manual_overrides_only
+2026,13,193,5317,22073,386,386,0,0,4215,0,1.0,1.0,1.0,0.9997284084736556,manual_overrides_only
