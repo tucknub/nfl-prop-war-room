@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "published_through_week": 13,
+  "published_through_week": 14,
   "completed_game_ids": [
     "2026_01_ARI_LAC",
     "2026_01_ATL_PIT",
@@ -195,14 +195,29 @@
     "2026_13_MIA_DEN",
     "2026_13_PHI_ARI",
     "2026_13_SF_NYG",
-    "2026_13_WAS_TEN"
+    "2026_13_WAS_TEN",
+    "2026_14_ATL_CLE",
+    "2026_14_BUF_GB",
+    "2026_14_CHI_MIA",
+    "2026_14_DEN_NYJ",
+    "2026_14_HOU_WAS",
+    "2026_14_IND_PHI",
+    "2026_14_KC_CIN",
+    "2026_14_LAC_LV",
+    "2026_14_LA_SF",
+    "2026_14_MIN_NE",
+    "2026_14_NO_CAR",
+    "2026_14_NYG_SEA",
+    "2026_14_PIT_JAX",
+    "2026_14_TB_BAL",
+    "2026_14_TEN_DET"
   ],
-  "generated_at_utc": "2026-12-14T05:11:12Z",
-  "canonical_rows": 5317,
-  "situational_rows": 41448,
-  "production_rows": 3682,
-  "opportunity_event_rows": 22073,
-  "quality_pass_rows": 5317,
+  "generated_at_utc": "2026-12-16T07:05:20Z",
+  "canonical_rows": 5727,
+  "situational_rows": 44675,
+  "production_rows": 3973,
+  "opportunity_event_rows": 23812,
+  "quality_pass_rows": 5727,
   "confirmed_partial_rows": 0,
   "suspected_partial_rows": 0,
   "limitations": [
@@ -213,12 +228,12 @@
     "Only consecutive fully completed regular-season weeks are admitted."
   ],
   "output_hashes": {
-    "canonical_sha256": "fc64eb4b0a20706a4c07821dfb522d51f2d738385f1ae00222acfe51052e829e",
-    "situational_sha256": "8c6c1776609cc6129774d2390000f0917b456549aa2c5e2e7fb276dc90d971a1",
-    "production_sha256": "43f13a00ef2df453fc83f0e94baf99fba4ef1c7f9f853d61fa6aeddf6ceee1de",
-    "events_sha256": "2cf6606149a2e6c6a140299f4841bdf8e2a0c5d6fa740b354c2dc0cc9dad702c",
-    "partial_sha256": "3d2e50f1ada3952d089b6160246660e68e24a7c986bcd9714c266795f6516946",
-    "join_sha256": "f6138762dc54a4bca040e37ed5a16bfe7658d5ae7999a0bf081430eebcd8fd85",
-    "source_sha256": "70e432bb211892e53f7451cd90d45b0390b43f14e97228927c3bfdf50f76162b"
+    "canonical_sha256": "4fd301eb2de2841564a4432ca038698370460a4338b1124583c84285a6b2bdc0",
+    "situational_sha256": "e757ed8086f474c00ab770eef001897f48a76df1b7d1b57a9e59dded0db17c01",
+    "production_sha256": "d00c82d1b0cd3d47e039ed88b4f1d13c1106b025c90f9c006273cc2523e96f17",
+    "events_sha256": "4d518f61ac7a2805854674f771a571d122f659f86f492637df270abe30d26fd3",
+    "partial_sha256": "5914099ea5db6b499f07fd872164a06c00f8b099d712953b2ee1d0e12ca9592f",
+    "join_sha256": "9a8093aad90532189847d2dae9deea06c4866832c4951fce6c21fe72ce17ecf7",
+    "source_sha256": "510feb2053a79fb49622a7c4fc16eb6ee51a67a4aa78e6f880e801d56534fd95"
   }
 }

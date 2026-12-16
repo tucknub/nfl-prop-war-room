@@ -193,7 +193,7 @@ season,week,game_id,home_team,away_team,schedule_final,pbp_present,fourth_quarte
 2026,13,2026_13_SF_NYG,NYG,SF,True,True,True,56,64,True
 2026,13,2026_13_WAS_TEN,TEN,WAS,True,True,True,70,53,True
 2026,14,2026_14_ATL_CLE,CLE,ATL,True,True,True,72,50,True
-2026,14,2026_14_BUF_GB,GB,BUF,True,False,False,0,0,False
+2026,14,2026_14_BUF_GB,GB,BUF,True,True,True,61,61,True
 2026,14,2026_14_CHI_MIA,MIA,CHI,True,True,True,75,57,True
 2026,14,2026_14_DEN_NYJ,NYJ,DEN,True,True,True,70,61,True
 2026,14,2026_14_HOU_WAS,WAS,HOU,True,True,True,55,79,True
@@ -204,7 +204,7 @@ season,week,game_id,home_team,away_team,schedule_final,pbp_present,fourth_quarte
 2026,14,2026_14_MIN_NE,NE,MIN,True,True,True,59,64,True
 2026,14,2026_14_NO_CAR,CAR,NO,True,True,True,74,56,True
 2026,14,2026_14_NYG_SEA,SEA,NYG,True,True,True,51,61,True
-2026,14,2026_14_PIT_JAX,JAX,PIT,False,False,False,0,0,False
+2026,14,2026_14_PIT_JAX,JAX,PIT,True,True,True,64,54,True
 2026,14,2026_14_TB_BAL,BAL,TB,True,True,True,53,74,True
 2026,14,2026_14_TEN_DET,DET,TEN,True,True,True,65,68,True
 2026,15,2026_15_ATL_WAS,WAS,ATL,False,False,False,0,0,False
