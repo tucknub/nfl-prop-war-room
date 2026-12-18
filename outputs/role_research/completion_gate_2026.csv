@@ -222,7 +222,7 @@ season,week,game_id,home_team,away_team,schedule_final,pbp_present,fourth_quarte
 2026,15,2026_15_NO_TB,TB,NO,False,False,False,0,0,False
 2026,15,2026_15_NYJ_ARI,ARI,NYJ,False,False,False,0,0,False
 2026,15,2026_15_SEA_PHI,PHI,SEA,False,False,False,0,0,False
-2026,15,2026_15_SF_LAC,LAC,SF,False,False,False,0,0,False
+2026,15,2026_15_SF_LAC,LAC,SF,True,True,True,65,70,True
 2026,16,2026_16_ARI_NO,NO,ARI,False,False,False,0,0,False
 2026,16,2026_16_BUF_DEN,DEN,BUF,False,False,False,0,0,False
 2026,16,2026_16_CAR_PIT,PIT,CAR,False,False,False,0,0,False
