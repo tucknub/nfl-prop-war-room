@@ -209,7 +209,7 @@ season,week,game_id,home_team,away_team,schedule_final,pbp_present,fourth_quarte
 2026,14,2026_14_TEN_DET,DET,TEN,True,True,True,65,68,True
 2026,15,2026_15_ATL_WAS,WAS,ATL,False,False,False,0,0,False
 2026,15,2026_15_BAL_PIT,PIT,BAL,False,False,False,0,0,False
-2026,15,2026_15_CHI_BUF,BUF,CHI,False,False,False,0,0,False
+2026,15,2026_15_CHI_BUF,BUF,CHI,True,True,True,60,64,True
 2026,15,2026_15_CIN_CAR,CAR,CIN,False,False,False,0,0,False
 2026,15,2026_15_CLE_NYG,NYG,CLE,False,False,False,0,0,False
 2026,15,2026_15_DAL_LA,LA,DAL,False,False,False,0,0,False
@@ -221,7 +221,7 @@ season,week,game_id,home_team,away_team,schedule_final,pbp_present,fourth_quarte
 2026,15,2026_15_NE_KC,KC,NE,False,False,False,0,0,False
 2026,15,2026_15_NO_TB,TB,NO,False,False,False,0,0,False
 2026,15,2026_15_NYJ_ARI,ARI,NYJ,False,False,False,0,0,False
-2026,15,2026_15_SEA_PHI,PHI,SEA,False,False,False,0,0,False
+2026,15,2026_15_SEA_PHI,PHI,SEA,True,True,True,59,57,True
 2026,15,2026_15_SF_LAC,LAC,SF,True,True,True,65,70,True
 2026,16,2026_16_ARI_NO,NO,ARI,False,False,False,0,0,False
 2026,16,2026_16_BUF_DEN,DEN,BUF,False,False,False,0,0,False
