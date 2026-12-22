@@ -218,7 +218,7 @@ season,week,game_id,home_team,away_team,schedule_final,pbp_present,fourth_quarte
 2026,15,2026_15_IND_TEN,TEN,IND,True,True,True,69,57,True
 2026,15,2026_15_JAX_HOU,HOU,JAX,True,True,True,59,66,True
 2026,15,2026_15_MIA_GB,GB,MIA,True,True,True,73,40,True
-2026,15,2026_15_NE_KC,KC,NE,False,False,False,0,0,False
+2026,15,2026_15_NE_KC,KC,NE,True,True,True,63,72,True
 2026,15,2026_15_NO_TB,TB,NO,True,True,True,65,65,True
 2026,15,2026_15_NYJ_ARI,ARI,NYJ,True,True,True,65,66,True
 2026,15,2026_15_SEA_PHI,PHI,SEA,True,True,True,59,57,True

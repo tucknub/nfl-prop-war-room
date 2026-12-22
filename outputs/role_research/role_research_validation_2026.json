@@ -1,12 +1,12 @@
 {
   "status": "PASS",
   "season": 2026,
-  "published_through_week": 14,
+  "published_through_week": 15,
   "checks": [
     {
       "check": "canonical_not_empty",
       "passed": true,
-      "observed": 5727,
+      "observed": 6173,
       "expected": "> 0"
     },
     {
@@ -105,7 +105,7 @@
     {
       "check": "opportunity_to_snap_coverage",
       "passed": true,
-      "observed": 0.9992449030958973,
+      "observed": 0.9992980814225549,
       "expected": ">= 0.995"
     }
   ]

@@ -1,5 +1,5 @@
 season,join,rows,matched_rows,coverage_rate
-2026,opportunity_to_identity,23812,23812,1.0
-2026,snap_to_identity_all_offense,7697,7697,1.0
-2026,snap_to_identity_report_positions,4540,4540,1.0
-2026,opportunity_to_snap_spine,3973,3970,0.9992449030958973
+2026,opportunity_to_identity,25648,25648,1.0
+2026,snap_to_identity_all_offense,8304,8304,1.0
+2026,snap_to_identity_report_positions,4892,4892,1.0
+2026,opportunity_to_snap_spine,4274,4271,0.9992980814225549
