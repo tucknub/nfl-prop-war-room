@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "season": 2026,
-  "published_through_week": 15,
+  "published_through_week": 16,
   "completed_game_ids": [
     "2026_01_ARI_LAC",
     "2026_01_ATL_PIT",
@@ -226,14 +226,30 @@
     "2026_15_NO_TB",
     "2026_15_NYJ_ARI",
     "2026_15_SEA_PHI",
-    "2026_15_SF_LAC"
+    "2026_15_SF_LAC",
+    "2026_16_ARI_NO",
+    "2026_16_BUF_DEN",
+    "2026_16_CAR_PIT",
+    "2026_16_CIN_IND",
+    "2026_16_CLE_BAL",
+    "2026_16_GB_CHI",
+    "2026_16_HOU_PHI",
+    "2026_16_JAX_DAL",
+    "2026_16_LAC_MIA",
+    "2026_16_LA_SEA",
+    "2026_16_NE_NYJ",
+    "2026_16_NYG_DET",
+    "2026_16_SF_KC",
+    "2026_16_TB_ATL",
+    "2026_16_TEN_LV",
+    "2026_16_WAS_MIN"
   ],
-  "generated_at_utc": "2026-12-28T23:54:35Z",
-  "canonical_rows": 6173,
-  "situational_rows": 48129,
-  "production_rows": 4274,
-  "opportunity_event_rows": 25648,
-  "quality_pass_rows": 6173,
+  "generated_at_utc": "2026-12-29T21:25:51Z",
+  "canonical_rows": 6608,
+  "situational_rows": 51515,
+  "production_rows": 4572,
+  "opportunity_event_rows": 27479,
+  "quality_pass_rows": 6608,
   "confirmed_partial_rows": 0,
   "suspected_partial_rows": 0,
   "limitations": [
@@ -244,12 +260,12 @@
     "Only consecutive fully completed regular-season weeks are admitted."
   ],
   "output_hashes": {
-    "canonical_sha256": "e620e75b9f9d794f23d43ff58ddb564ffc45da573d5692b594ecb727834c2268",
-    "situational_sha256": "fe338aacf7ef448c2e3f9f9d08b083d00b0adea1e226f840d44b208c1fdc84c4",
-    "production_sha256": "5d985b95eea3b8228aa3790838ab9488ce3fea29c809e836553b24f8a00c9030",
-    "events_sha256": "928ce0945d6998329ad578b38b3b26d17124c246f9d557c83e89691931c16f29",
-    "partial_sha256": "41869962f9c7ae1e769ab242bfd1d9f47205ffdfe0ac163e5e7efd0459582916",
-    "join_sha256": "72d58918c291a6401c3da02306572a481d5282e14fb7cfb982b866cbe2e92f01",
-    "source_sha256": "348a552ed36f1a5a1b134d958318c0967760ddea17e3da5fc91452889e26c665"
+    "canonical_sha256": "78e58366fa8adbf861eddf3d570699ee6c654af391d8e5f2c179bd4b2fb44084",
+    "situational_sha256": "f1a2d27ba6f930c497ea58b95a616797aa6c3d44fe0f91cc3d46eda2d8880df7",
+    "production_sha256": "2455ceaed6719188d9acffc333429ad430fe3deb734d7cdbe220d07d43867a1a",
+    "events_sha256": "078c200a410e0b1bbd47a63334a39e94498f9c3ae17bda7db7b4281412987354",
+    "partial_sha256": "5deaec8cad9312b16debeaca852a3508042ddf1cf54a382033da5db0a91ffdc8",
+    "join_sha256": "8e7e32f4a249f0d42d998f434dece697f97b509ef9fb5fa4d92908f86889c592",
+    "source_sha256": "2ebbede5eb1793fb6b68d1becc70144de4c4b183bcd73c4c20af888d54acff0c"
   }
 }
