@@ -244,11 +244,11 @@
     "2026_16_TEN_LV",
     "2026_16_WAS_MIN"
   ],
-  "generated_at_utc": "2026-12-30T20:50:52Z",
+  "generated_at_utc": "2026-12-31T20:59:15Z",
   "canonical_rows": 6608,
-  "situational_rows": 51515,
-  "production_rows": 4572,
-  "opportunity_event_rows": 27479,
+  "situational_rows": 51543,
+  "production_rows": 4574,
+  "opportunity_event_rows": 27488,
   "quality_pass_rows": 6608,
   "confirmed_partial_rows": 0,
   "suspected_partial_rows": 0,
@@ -260,12 +260,12 @@
     "Only consecutive fully completed regular-season weeks are admitted."
   ],
   "output_hashes": {
-    "canonical_sha256": "78e58366fa8adbf861eddf3d570699ee6c654af391d8e5f2c179bd4b2fb44084",
-    "situational_sha256": "f1a2d27ba6f930c497ea58b95a616797aa6c3d44fe0f91cc3d46eda2d8880df7",
-    "production_sha256": "2455ceaed6719188d9acffc333429ad430fe3deb734d7cdbe220d07d43867a1a",
-    "events_sha256": "078c200a410e0b1bbd47a63334a39e94498f9c3ae17bda7db7b4281412987354",
+    "canonical_sha256": "f98aeafafe80612d4630f77548df5a46042b6ce4628fda206e027a8a829d5e56",
+    "situational_sha256": "3adc41a6c79ecdcca71eebc50f7d7213540121cb275f6a1d3522aede24ecc13a",
+    "production_sha256": "f388e2dcc7147cf7770712c998267ef3cf6ea9eeaa346f47ded39cb7989fe190",
+    "events_sha256": "b4e2fa318c7319b53fc859a46fa9e6504c053cb24cca1785c523550ee8e8e781",
     "partial_sha256": "5deaec8cad9312b16debeaca852a3508042ddf1cf54a382033da5db0a91ffdc8",
-    "join_sha256": "8e7e32f4a249f0d42d998f434dece697f97b509ef9fb5fa4d92908f86889c592",
-    "source_sha256": "2ebbede5eb1793fb6b68d1becc70144de4c4b183bcd73c4c20af888d54acff0c"
+    "join_sha256": "32189492ef897ee06f4a5c4eb93582f20bc612bcd0348eb2facea22239bb4cb0",
+    "source_sha256": "aa4887c3895b198dd072454021184144ce87f23b0f94a885d9033259274507cc"
   }
 }

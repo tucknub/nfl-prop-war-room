@@ -105,7 +105,7 @@
     {
       "check": "opportunity_to_snap_coverage",
       "passed": true,
-      "observed": 0.9991251093613298,
+      "observed": 0.9991254919108001,
       "expected": ">= 0.995"
     }
   ]
